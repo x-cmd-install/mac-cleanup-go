@@ -47,12 +47,12 @@ Total: **19,416** lines of code across **110** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 3 | 12 | 2 | 0 | 0 | 16 |
-| last60d | 2026-10-06 | 3 | 12 | 2 | 0 | 0 | 16 |
-| 90d | 2026-09-06 | 3 | 12 | 2 | 0 | 0 | 16 |
-| last180d | 2026-06-08 | 4 | 20 | 2 | 1 | 0 | 24 |
-| 360d | 2025-12-10 | 34 | 85 | 2 | 17 | 0 | 235 |
-| last720d | 2024-12-15 | 34 | 85 | 2 | 17 | 0 | 256 |
+| 30d | 2026-11-06 | 3 | 12 | 2 | 0 | 0 | 0 |
+| last60d | 2026-10-07 | 3 | 12 | 2 | 0 | 0 | 0 |
+| 90d | 2026-09-07 | 3 | 12 | 2 | 0 | 0 | 0 |
+| last180d | 2026-06-09 | 4 | 20 | 2 | 1 | 0 | 0 |
+| 360d | 2025-12-11 | 34 | 85 | 2 | 17 | 0 | 0 |
+| last720d | 2024-12-16 | 34 | 85 | 2 | 17 | 0 | 256 |
 
 ## Release assets
 
@@ -61,6 +61,14 @@ Total: **19,416** lines of code across **110** files in the top 5 languages.
 | [checksums.txt](https://github.com/2ykwang/mac-cleanup-go/releases/download/v2.0.0/checksums.txt) | 214 B | `other` |
 | [mac-cleanup-go_2.0.0_darwin_amd64.tar.gz](https://github.com/2ykwang/mac-cleanup-go/releases/download/v2.0.0/mac-cleanup-go_2.0.0_darwin_amd64.tar.gz) | 3.9 MiB | `native/darwin/x64` |
 | [mac-cleanup-go_2.0.0_darwin_arm64.tar.gz](https://github.com/2ykwang/mac-cleanup-go/releases/download/v2.0.0/mac-cleanup-go_2.0.0_darwin_arm64.tar.gz) | 3.6 MiB | `native/darwin/arm64` |
+
+## Distribution status
+
+Reported by **3** distros on [repology.org](https://repology.org/project/mac-cleanup-go). **2** are ✅ on the latest upstream release, **0** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `2.0.0` | ✅ latest |
 
 ## Improve this data
 
@@ -71,4 +79,4 @@ Install metadata for mac-cleanup-go lives in the [x-cmd/install](https://github.
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T09:23:09Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T08:29:44Z._
