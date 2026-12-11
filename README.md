@@ -37,7 +37,7 @@ Total: **19,416** lines of code across **110** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 469 · **Forks**: 12 · **Open issues**: 17 · **Contributors**: 2
+- **Stars**: 470 · **Forks**: 12 · **Open issues**: 17 · **Contributors**: 2
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **19,416** lines of code across **110** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 3 | 12 | 2 | 0 | 0 | 16 |
-| last60d | 2026-10-10 | 3 | 12 | 2 | 0 | 0 | 16 |
-| 90d | 2026-09-10 | 3 | 12 | 2 | 0 | 0 | 16 |
-| last180d | 2026-06-12 | 4 | 18 | 2 | 1 | 0 | 24 |
-| 360d | 2025-12-14 | 34 | 85 | 2 | 17 | 0 | 235 |
-| last720d | 2024-12-19 | 34 | 85 | 2 | 17 | 0 | 256 |
+| 30d | 2026-11-11 | 3 | 12 | 2 | 0 | 0 | 16 |
+| last60d | 2026-10-12 | 3 | 12 | 2 | 0 | 0 | 16 |
+| 90d | 2026-09-12 | 3 | 12 | 2 | 0 | 0 | 16 |
+| last180d | 2026-06-14 | 4 | 18 | 2 | 1 | 0 | 24 |
+| 360d | 2025-12-16 | 34 | 85 | 2 | 17 | 0 | 235 |
+| last720d | 2024-12-21 | 34 | 85 | 2 | 17 | 0 | 256 |
 
 ## Release assets
 
@@ -71,4 +71,4 @@ Install metadata for mac-cleanup-go lives in the [x-cmd/install](https://github.
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T13:33:02Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T17:21:51Z._
