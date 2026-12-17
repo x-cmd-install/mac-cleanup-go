@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 4055941,
       "digest": "sha256:63a7421013ed5183e0cf129e4400e4d2fca9f5be24fb79b06e19bdf3e3e95c5b",
-      "download_count": 6,
+      "download_count": 7,
       "created_at": "2026-11-21T17:52:48Z",
       "updated_at": "2026-11-21T17:52:48Z",
       "browser_download_url": "https://github.com/2ykwang/mac-cleanup-go/releases/download/v2.0.0/mac-cleanup-go_2.0.0_darwin_amd64.tar.gz"
