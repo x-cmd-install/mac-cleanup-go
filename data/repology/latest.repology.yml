@@ -24,3 +24,15 @@
   origversion: null
   status: rolling
   summary: TUI macOS cleaner that scans caches/logs and lets you select what to delete
+- repo: vaur
+  srcname: mac-cleanup-go
+  binname: mac-cleanup-go
+  visiblename: mac-cleanup-go
+  version: 2.0.0
+  origversion: 2.0.0-1
+  status: newest
+  summary: TUI macOS cleaner that scans caches/logs, shows sizes/paths, lets you select what to delete before Trash.
+  maintainers:
+    - fallback-mnt-vaur@repology
+  licenses:
+    - MIT
