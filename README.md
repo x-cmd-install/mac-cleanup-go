@@ -14,11 +14,11 @@ x install mac-cleanup-go
 
 ## Code insight
 
-Total: **19,416** lines of code across **110** files in the top 5 languages.
+Total: **20,019** lines of code across **116** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 17,120 | 599 | 3,751 | 105 |
+| Go | 17,723 | 658 | 3,872 | 111 |
 | Yaml | 2,013 | 20 | 206 | 2 |
 | ObjectiveC | 125 | 1 | 24 | 1 |
 | Makefile | 91 | 7 | 28 | 1 |
@@ -31,8 +31,8 @@ Total: **19,416** lines of code across **110** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v2.0.0` (2026-11-21)
-- **Last commit**: 2026-11-22
+- **Latest**: `v2.1.0` (2026-12-27)
+- **Last commit**: 2026-12-27
 - **Assets in release**: 3
 
 ## Popularity
@@ -41,34 +41,26 @@ Total: **19,416** lines of code across **110** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 34 · **Merged PRs**: 85 · **Open PRs**: 2 · **Closed issues**: 17 · **Open issues**: 0 · **Commits**: 256
+- **Releases**: 35 · **Merged PRs**: 85 · **Open PRs**: 2 · **Closed issues**: 17 · **Open issues**: 0 · **Commits**: 259
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 0 | 0 | 2 | 0 | 0 | 0 |
-| last60d | 2026-10-28 | 3 | 12 | 2 | 0 | 0 | 16 |
-| 90d | 2026-09-28 | 3 | 12 | 2 | 0 | 0 | 16 |
-| last180d | 2026-06-30 | 4 | 17 | 2 | 1 | 0 | 20 |
-| 360d | 2026-01-01 | 34 | 85 | 2 | 17 | 0 | 136 |
-| last720d | 2025-01-06 | 34 | 85 | 2 | 17 | 0 | 256 |
+| 30d | 2026-11-28 | 1 | 0 | 2 | 0 | 0 | 3 |
+| last60d | 2026-10-29 | 4 | 12 | 2 | 0 | 0 | 19 |
+| 90d | 2026-09-29 | 4 | 12 | 2 | 0 | 0 | 19 |
+| last180d | 2026-07-01 | 5 | 17 | 2 | 1 | 0 | 23 |
+| 360d | 2026-01-02 | 35 | 85 | 2 | 17 | 0 | 139 |
+| last720d | 2025-01-07 | 35 | 85 | 2 | 17 | 0 | 259 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [checksums.txt](https://github.com/2ykwang/mac-cleanup-go/releases/download/v2.0.0/checksums.txt) | 214 B | `other` |
-| [mac-cleanup-go_2.0.0_darwin_amd64.tar.gz](https://github.com/2ykwang/mac-cleanup-go/releases/download/v2.0.0/mac-cleanup-go_2.0.0_darwin_amd64.tar.gz) | 3.9 MiB | `native/darwin/x64` |
-| [mac-cleanup-go_2.0.0_darwin_arm64.tar.gz](https://github.com/2ykwang/mac-cleanup-go/releases/download/v2.0.0/mac-cleanup-go_2.0.0_darwin_arm64.tar.gz) | 3.6 MiB | `native/darwin/arm64` |
-
-## Distribution status
-
-Reported by **4** distros on [repology.org](https://repology.org/project/mac-cleanup-go). **3** are ✅ on the latest upstream release, **0** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `2.0.0` | ✅ latest |
+| [checksums.txt](https://github.com/2ykwang/mac-cleanup-go/releases/download/v2.1.0/checksums.txt) | 214 B | `other` |
+| [mac-cleanup-go_2.1.0_darwin_amd64.tar.gz](https://github.com/2ykwang/mac-cleanup-go/releases/download/v2.1.0/mac-cleanup-go_2.1.0_darwin_amd64.tar.gz) | 3.9 MiB | `native/darwin/x64` |
+| [mac-cleanup-go_2.1.0_darwin_arm64.tar.gz](https://github.com/2ykwang/mac-cleanup-go/releases/download/v2.1.0/mac-cleanup-go_2.1.0_darwin_arm64.tar.gz) | 3.6 MiB | `native/darwin/arm64` |
 
 ## Improve this data
 
@@ -79,4 +71,4 @@ Install metadata for mac-cleanup-go lives in the [x-cmd/install](https://github.
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:46:10Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:42:57Z._

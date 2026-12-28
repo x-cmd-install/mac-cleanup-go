@@ -14,11 +14,11 @@ x install mac-cleanup-go
 
 ## 代码洞察
 
-合计: **19,416** 行代码（覆盖前 5 种语言、共 **110** 个文件）。
+合计: **20,019** 行代码（覆盖前 5 种语言、共 **116** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 17,120 | 599 | 3,751 | 105 |
+| Go | 17,723 | 658 | 3,872 | 111 |
 | Yaml | 2,013 | 20 | 206 | 2 |
 | ObjectiveC | 125 | 1 | 24 | 1 |
 | Makefile | 91 | 7 | 28 | 1 |
@@ -31,8 +31,8 @@ x install mac-cleanup-go
 
 ## 发布
 
-- **最新版本**: `v2.0.0` (2026-11-21)
-- **最近提交**: 2026-11-22
+- **最新版本**: `v2.1.0` (2026-12-27)
+- **最近提交**: 2026-12-27
 - **Release 含资产**: 3 个
 
 ## 流行度
@@ -41,34 +41,26 @@ x install mac-cleanup-go
 
 ## 累计统计
 
-- **发布数**: 34 · **已合并 PR**: 85 · **开放 PR**: 2 · **已关闭 issue**: 17 · **开放 issue**: 0 · **提交数**: 256
+- **发布数**: 35 · **已合并 PR**: 85 · **开放 PR**: 2 · **已关闭 issue**: 17 · **开放 issue**: 0 · **提交数**: 259
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 0 | 0 | 2 | 0 | 0 | 0 |
-| last60d | 2026-10-28 | 3 | 12 | 2 | 0 | 0 | 16 |
-| 90d | 2026-09-28 | 3 | 12 | 2 | 0 | 0 | 16 |
-| last180d | 2026-06-30 | 4 | 17 | 2 | 1 | 0 | 20 |
-| 360d | 2026-01-01 | 34 | 85 | 2 | 17 | 0 | 136 |
-| last720d | 2025-01-06 | 34 | 85 | 2 | 17 | 0 | 256 |
+| 30d | 2026-11-28 | 1 | 0 | 2 | 0 | 0 | 3 |
+| last60d | 2026-10-29 | 4 | 12 | 2 | 0 | 0 | 19 |
+| 90d | 2026-09-29 | 4 | 12 | 2 | 0 | 0 | 19 |
+| last180d | 2026-07-01 | 5 | 17 | 2 | 1 | 0 | 23 |
+| 360d | 2026-01-02 | 35 | 85 | 2 | 17 | 0 | 139 |
+| last720d | 2025-01-07 | 35 | 85 | 2 | 17 | 0 | 259 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [checksums.txt](https://github.com/2ykwang/mac-cleanup-go/releases/download/v2.0.0/checksums.txt) | 214 B | `other` |
-| [mac-cleanup-go_2.0.0_darwin_amd64.tar.gz](https://github.com/2ykwang/mac-cleanup-go/releases/download/v2.0.0/mac-cleanup-go_2.0.0_darwin_amd64.tar.gz) | 3.9 MiB | `native/darwin/x64` |
-| [mac-cleanup-go_2.0.0_darwin_arm64.tar.gz](https://github.com/2ykwang/mac-cleanup-go/releases/download/v2.0.0/mac-cleanup-go_2.0.0_darwin_arm64.tar.gz) | 3.6 MiB | `native/darwin/arm64` |
-
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/mac-cleanup-go) 上共有 **4** 个发行版报告此项目。**3** 个 ✅ 已是最新上游版本，**0** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Homebrew | `2.0.0` | ✅ latest |
+| [checksums.txt](https://github.com/2ykwang/mac-cleanup-go/releases/download/v2.1.0/checksums.txt) | 214 B | `other` |
+| [mac-cleanup-go_2.1.0_darwin_amd64.tar.gz](https://github.com/2ykwang/mac-cleanup-go/releases/download/v2.1.0/mac-cleanup-go_2.1.0_darwin_amd64.tar.gz) | 3.9 MiB | `native/darwin/x64` |
+| [mac-cleanup-go_2.1.0_darwin_arm64.tar.gz](https://github.com/2ykwang/mac-cleanup-go/releases/download/v2.1.0/mac-cleanup-go_2.1.0_darwin_arm64.tar.gz) | 3.6 MiB | `native/darwin/arm64` |
 
 ## 改进这些数据
 
@@ -79,4 +71,4 @@ mac-cleanup-go 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/in
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261227.yml` · 2026-12-27T06:46:10Z._
+_数据快照: `data/card/261228.yml` · 2026-12-28T07:42:57Z._
