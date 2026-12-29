@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 214,
       "digest": "sha256:afe20026b44208a6d051beb8d641a1a369cb9433b4d99b9b19f0272ea0a01be2",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-27T16:47:03Z",
       "updated_at": "2026-12-27T16:47:03Z",
       "browser_download_url": "https://github.com/2ykwang/mac-cleanup-go/releases/download/v2.1.0/checksums.txt"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 4084649,
       "digest": "sha256:4de5aed9c2c01349a1b980194ee4d404ed6a3f7fb79d6530b25fafc8c9be81ba",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-27T16:47:03Z",
       "updated_at": "2026-12-27T16:47:04Z",
       "browser_download_url": "https://github.com/2ykwang/mac-cleanup-go/releases/download/v2.1.0/mac-cleanup-go_2.1.0_darwin_amd64.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 3764203,
       "digest": "sha256:4cd999fad5bb5c92188c4370e5bc628705fdb10d943ef0bc9dd88beaa8faff0c",
-      "download_count": 3,
+      "download_count": 5,
       "created_at": "2026-12-27T16:47:03Z",
       "updated_at": "2026-12-27T16:47:04Z",
       "browser_download_url": "https://github.com/2ykwang/mac-cleanup-go/releases/download/v2.1.0/mac-cleanup-go_2.1.0_darwin_arm64.tar.gz"
