@@ -4,7 +4,7 @@
   visiblename: mac-cleanup-go
   version: 2.0.0
   origversion: 2.0.0-1
-  status: newest
+  status: outdated
   summary: TUI macOS cleaner that scans caches/logs, shows sizes/paths, lets you select what to delete before Trash.
   maintainers:
     - fallback-mnt-aur@repology
@@ -13,7 +13,7 @@
 - repo: homebrew
   srcname: mac-cleanup-go
   visiblename: mac-cleanup-go
-  version: 2.0.0
+  version: 2.1.0
   origversion: null
   status: newest
   summary: TUI macOS cleaner that scans caches/logs and lets you select what to delete
@@ -30,7 +30,7 @@
   visiblename: mac-cleanup-go
   version: 2.0.0
   origversion: 2.0.0-1
-  status: newest
+  status: outdated
   summary: TUI macOS cleaner that scans caches/logs, shows sizes/paths, lets you select what to delete before Trash.
   maintainers:
     - fallback-mnt-vaur@repology
