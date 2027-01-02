@@ -32,27 +32,27 @@ x install mac-cleanup-go
 ## 发布
 
 - **最新版本**: `v2.1.0` (2026-12-27)
-- **最近提交**: 2026-12-27
+- **最近提交**: 2027-01-02
 - **Release 含资产**: 3 个
 
 ## 流行度
 
-- **Star**: 470 · **Fork**: 12 · **开放 issue**: 17 · **贡献者**: 2
+- **Star**: 471 · **Fork**: 12 · **开放 issue**: 17 · **贡献者**: 2
 
 ## 累计统计
 
-- **发布数**: 35 · **已合并 PR**: 85 · **开放 PR**: 2 · **已关闭 issue**: 17 · **开放 issue**: 0 · **提交数**: 259
+- **发布数**: 35 · **已合并 PR**: 87 · **开放 PR**: 0 · **已关闭 issue**: 17 · **开放 issue**: 0 · **提交数**: 262
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 1 | 0 | 2 | 0 | 0 | 3 |
-| last60d | 2026-11-02 | 4 | 12 | 2 | 0 | 0 | 19 |
-| 90d | 2026-10-03 | 4 | 12 | 2 | 0 | 0 | 19 |
-| last180d | 2026-07-05 | 5 | 16 | 2 | 1 | 0 | 23 |
-| 360d | 2026-01-06 | 24 | 78 | 2 | 17 | 0 | 139 |
-| last720d | 2025-01-11 | 35 | 85 | 2 | 17 | 0 | 259 |
+| 30d | 2026-12-03 | 1 | 2 | 0 | 0 | 0 | 6 |
+| last60d | 2026-11-03 | 4 | 14 | 0 | 0 | 0 | 22 |
+| 90d | 2026-10-04 | 4 | 14 | 0 | 0 | 0 | 22 |
+| last180d | 2026-07-06 | 5 | 18 | 0 | 1 | 0 | 26 |
+| 360d | 2026-01-07 | 24 | 80 | 0 | 17 | 0 | 142 |
+| last720d | 2025-01-12 | 35 | 87 | 0 | 17 | 0 | 262 |
 
 ## Release 资产
 
@@ -61,14 +61,6 @@ x install mac-cleanup-go
 | [checksums.txt](https://github.com/2ykwang/mac-cleanup-go/releases/download/v2.1.0/checksums.txt) | 214 B | `other` |
 | [mac-cleanup-go_2.1.0_darwin_amd64.tar.gz](https://github.com/2ykwang/mac-cleanup-go/releases/download/v2.1.0/mac-cleanup-go_2.1.0_darwin_amd64.tar.gz) | 3.9 MiB | `native/darwin/x64` |
 | [mac-cleanup-go_2.1.0_darwin_arm64.tar.gz](https://github.com/2ykwang/mac-cleanup-go/releases/download/v2.1.0/mac-cleanup-go_2.1.0_darwin_arm64.tar.gz) | 3.6 MiB | `native/darwin/arm64` |
-
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/mac-cleanup-go) 上共有 **4** 个发行版报告此项目。**1** 个 ✅ 已是最新上游版本，**2** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Homebrew | `2.1.0` | ✅ latest |
 
 ## 改进这些数据
 
@@ -79,4 +71,4 @@ mac-cleanup-go 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/in
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/270101.yml` · 2027-01-01T07:58:41Z._
+_数据快照: `data/card/270102.yml` · 2027-01-02T07:38:11Z._
